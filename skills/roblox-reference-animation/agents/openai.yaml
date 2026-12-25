@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender → Roblox • Игровая анимация"
+  short_description: "Модели по ракурсам, UV и игровая анимация в Roblox"
+  default_prompt: "Используй $roblox-reference-animation для создания модели по моим референсам, проекции UV по ракурсам, анимации в Blender и проверки в Roblox Studio."
